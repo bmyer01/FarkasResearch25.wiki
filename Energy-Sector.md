@@ -2,6 +2,42 @@
 
 
 ## Potential Attack Vectors
+1. Ransomware
+Attackers encrypt critical energy grid data and demand payment to release it, potentially causing widespread power outages or financial losses.
+
+2. Phishing
+Cybercriminals use phishing emails or social engineering tactics to gain access to energy companies' internal systems or employee credentials.
+
+3. Denial-of-Service (DoS) Attacks
+Attackers overwhelm energy infrastructure systems (e.g., grid management) with traffic, disrupting power delivery and operations.
+
+4. Malware
+Malicious software that can compromise energy management systems, including viruses, worms, and advanced persistent threats (APTs).
+
+5. Insider Threats
+Employees or contractors within energy organizations who misuse their access to compromise systems or steal sensitive data.
+
+6. Supply Chain Attacks
+Vulnerabilities in third-party vendors or services that can provide entry points into critical energy systems.
+
+7. State-Sponsored Attacks
+Cyberattacks from foreign governments targeting energy infrastructure to cause disruption or gain strategic advantage.
+
+### Specific Threats to Energy Sub-Sectors
+1. Electric Grid
+Attacks on grid control systems, SCADA (Supervisory Control and Data Acquisition) systems, and grid balancing could lead to blackouts or failures in power distribution.
+
+2. Oil and Gas
+Cyberattacks targeting drilling operations, transportation pipelines, and refining processes can cause operational shutdowns or safety hazards.
+
+3. Renewable Energy
+Malware or ransomware attacks that target smart grids, energy storage systems, or renewable power plants (such as wind turbines or solar arrays) can disrupt clean energy production.
+
+4. Nuclear Energy
+Critical cyber threats to nuclear plants, including attacks on reactor control systems, could cause safety risks or lead to data breaches.
+
+5. Natural Gas
+Disruption of pipeline control systems or natural gas storage and distribution networks could result in gas shortages or dangerous leaks.
 
 ## Policies
 ### Cybersecurity Frameworks and Guidelines
