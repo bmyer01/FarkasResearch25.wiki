@@ -1,26 +1,19 @@
 ## Organizations
 ### Government Agencies
 U.S. Department of Energy (DOE)
-The DOE oversees energy production, regulation, and research in the U.S., and is a key player in ensuring the energy sector’s security.
 
 Energy Information Administration (EIA)
-An arm of the DOE, providing statistical analysis and information about U.S. energy production and consumption.
 
 Federal Energy Regulatory Commission (FERC)
-Regulates interstate transmission of electricity, natural gas, and oil, ensuring that energy markets are fair and efficient.
 
 ### Industry Trade Associations
 American Petroleum Institute (API)
-Represents the oil and natural gas industry, advocating for energy policies, safety, and environmental standards.
 
 National Renewable Energy Laboratory (NREL)
-A national laboratory that focuses on advancing renewable energy technologies and their integration into the energy grid.
 
 Electric Power Research Institute (EPRI)
-Focuses on electricity generation, delivery, and use, aiming to provide safe, affordable, and reliable electricity.
 
 National Association of Regulatory Utility Commissioners (NARUC)
-Represents state public service commissioners and advocates for regulation that benefits both energy consumers and companies.
 
 ### Critical Infrastructure Sectors
 Electricity
